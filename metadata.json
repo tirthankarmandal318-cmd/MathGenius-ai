@@ -1,0 +1,8 @@
+{
+  "name": "MathGenius AI",
+  "description": "A powerful mobile-first math solver covering everything from Algebra to Category Theory. Supports English, Hindi, and Bangla with step-by-step explanations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
